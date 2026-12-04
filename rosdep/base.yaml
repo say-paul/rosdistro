@@ -191,7 +191,9 @@ assimp-dev:
   nixos: [assimp]
   openembedded: [assimp@openembedded-core]
   opensuse: [assimp-devel]
-  rhel: [assimp-devel]
+  rhel:
+    '*': [assimp-devel]
+    '10': [assimp-devel, zlib-devel]
   slackware: [assimp]
   ubuntu:
     '*': [libassimp-dev]
